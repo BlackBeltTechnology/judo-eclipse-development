@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <?pde?>
-<target includeMode="feature" name="hu.blackbelt.judo.eclipse.epp.package.architect.targetdefinition.target" sequenceNumber="1558342632">
+<target includeMode="feature" name="hu.blackbelt.judo.eclipse.development.targetdefinition.target" sequenceNumber="1558342632">
   <locations>
 	  <location includeAllPlatforms="false" includeConfigurePhase="true" includeMode="planner" includeSource="true" type="InstallableUnit">
 		  <repository location="https://nexus.judo.technology/repository/p2/judo-eclipse-zulu-jdk/8.0.242"/>
@@ -244,6 +244,7 @@
 		  <unit id="slf4j.api" version="1.7.22"/>
 		  <repository location="https://nexus.judo.technology/repository/p2/p2-swagger/1.0.1"/>
 	  </location>
+
 	  <!--
 	  <location includeAllPlatforms="false" includeConfigurePhase="true" includeMode="planner" includeSource="true" type="InstallableUnit">
 		  <repository location="http://www.genuitec.com/updates/devstyle/ci/"/>
@@ -256,8 +257,8 @@
 	  </location>
 
       <location includeAllPlatforms="false" includeConfigurePhase="true" includeMode="planner" includeSource="true" type="InstallableUnit">
-		  <repository location="file:/Users/robson/Project/judo-ng/models/judo-meta-esm/1.1.0.20200508_121931_58f9bc3_develop"/>
-<!-- 		  <repository location="https://nexus.judo.technology/repository/p2/judo-meta-esm/1.1.0.20200508_121931_58f9bc3_develop"/> -->
+<!--		  <repository location="file:/Users/robson/Project/judo-ng/models/judo-meta-esm/1.1.0.20200508_121931_58f9bc3_develop"/> -->
+ 		  <repository location="https://nexus.judo.technology/repository/p2/judo-meta-esm/1.1.0.20200508_121931_58f9bc3_develop"/>
           <unit id="hu.blackbelt.judo.meta.esm.designer.feature.feature.group" version="0.0.0"/>
 		  <unit id="hu.blackbelt.judo.meta.esm.feature.feature.group" version="0.0.0"/>
       </location>
