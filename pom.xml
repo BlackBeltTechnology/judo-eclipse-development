@@ -54,7 +54,7 @@
         <emf-genmodel-generator-version>1.0.0</emf-genmodel-generator-version>
         <judo-genmodel-generator-version>1.0.0</judo-genmodel-generator-version>
 
-        <judo-platform-eclipse-version>1.0.0.20200605_121421_0ff7932_develop</judo-platform-eclipse-version>
+        <judo-platform-eclipse-version>1.0.0.20200605_125154_a3c8bdf_develop</judo-platform-eclipse-version>
         <judo-meta-esm-version>1.1.0.20200604_172432_ee0db8a_develop</judo-meta-esm-version>
 
     </properties>
