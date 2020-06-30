@@ -48,14 +48,14 @@
 
         <p2-swagger-version>1.0.1</p2-swagger-version>
         <judo-eclipse-zulu-jdk-version>8.0.242</judo-eclipse-zulu-jdk-version>
-        <judo-epp-common-version>4.14.0.20200319_144930_bb746f9_develop</judo-epp-common-version>
+        <judo-epp-common-version>4.14.0.20200629_211917_1ba9c29_develop</judo-epp-common-version>
 
         <epsilon-runtime-eclipse-version>1.2.2</epsilon-runtime-eclipse-version>
         <emf-genmodel-generator-version>1.0.0</emf-genmodel-generator-version>
         <judo-genmodel-generator-version>1.0.0</judo-genmodel-generator-version>
 
-        <judo-platform-eclipse-version>1.0.0.20200619_224528_6ca0a91_develop</judo-platform-eclipse-version>
-        <judo-meta-esm-version>1.1.0.20200619_155210_ec4f76d_develop</judo-meta-esm-version>
+        <judo-platform-eclipse-version>1.0.0.20200630_034448_4abae08_develop</judo-platform-eclipse-version>
+        <judo-meta-esm-version>1.1.0.20200629_201342_8f1e8ac_develop</judo-meta-esm-version>
 
     </properties>
     <prerequisites>
