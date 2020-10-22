@@ -47,32 +47,32 @@
         <project-repositoryId>BlackBeltTechnology/judo-eclipse-development</project-repositoryId>
 
         <p2-swagger-version>1.0.1</p2-swagger-version>
-        <judo-eclipse-zulu-jdk-version>8.0.242</judo-eclipse-zulu-jdk-version>
-        <judo-epp-common-version>4.14.0.20200701_072710_546fcb4_develop</judo-epp-common-version>
+        <judo-eclipse-zulu-jdk-version>11.0.8</judo-eclipse-zulu-jdk-version>
+        <judo-epp-common-version>4.17.0.20201017_232051_3c226d6_develop</judo-epp-common-version>
 
-        <epsilon-runtime-eclipse-version>1.2.2</epsilon-runtime-eclipse-version>
+        <epsilon-runtime-eclipse-version>1.2.5.20201022_015722_171aff5_develop</epsilon-runtime-eclipse-version>
         <emf-genmodel-generator-version>1.0.1</emf-genmodel-generator-version>
         <judo-genmodel-generator-version>1.0.0</judo-genmodel-generator-version>
 
-        <judo-platform-eclipse-version>1.0.0.20201009_163214_35716c2_develop</judo-platform-eclipse-version>
+        <judo-platform-eclipse-version>1.0.0.20201022_142536_05c9d37_develop</judo-platform-eclipse-version>
 
-        <judo-meta-rdbms-version>1.0.0.20201009_141638_3f12aa2_develop</judo-meta-rdbms-version>
-        <judo-meta-esm-version>1.1.0.20201009_125950_97162a8_develop</judo-meta-esm-version>
-        <judo-meta-psm-version>1.1.0.20201001_105005_43299d9_develop</judo-meta-psm-version>
-        <judo-meta-jql-version>1.0.1.20201009_140430_1d6f14c_develop</judo-meta-jql-version>
-        <judo-meta-jcl-version>1.0.1.20201009_150422_5f4875e_develop</judo-meta-jcl-version>
-        <judo-meta-script-version>1.0.1.20201009_152946_c828b96_develop</judo-meta-script-version>
-        <judo-meta-asm-version>1.1.0.20201009_135744_e2ee8ed_develop</judo-meta-asm-version>
-        <judo-meta-expression-version>1.0.1.20201009_142625_eaf6559_develop</judo-meta-expression-version>
-        <judo-meta-measure-version>1.0.0.20201009_141245_f1a287b_develop</judo-meta-measure-version>
-        <judo-meta-liquibase-version>1.0.0.20201009_140916_789dba3_develop</judo-meta-liquibase-version>
-        <judo-meta-openapi-version>1.0.0.20201009_141648_21cde71_develop</judo-meta-openapi-version>
+        <judo-meta-rdbms-version>1.0.0.20201022_125547_f7c97de_develop</judo-meta-rdbms-version>
+        <judo-meta-esm-version>1.1.0.20201022_120939_3a8b473_develop</judo-meta-esm-version>
+        <judo-meta-psm-version>1.1.0.20201022_120942_1b9bdff_develop</judo-meta-psm-version>
+        <judo-meta-jql-version>1.0.1.20201022_124948_eab0a7e_develop</judo-meta-jql-version>
+        <judo-meta-jcl-version>1.0.1.20201022_130550_28b989b_develop</judo-meta-jcl-version>
+        <judo-meta-script-version>1.0.1.20201022_131901_feb9b19_develop</judo-meta-script-version>
+        <judo-meta-asm-version>1.1.0.20201022_124927_294646c_develop</judo-meta-asm-version>
+        <judo-meta-expression-version>1.0.1.20201022_130328_a13d9aa_develop</judo-meta-expression-version>
+        <judo-meta-measure-version>1.0.0.20201022_125543_5c46723_develop</judo-meta-measure-version>
+        <judo-meta-liquibase-version>1.0.0.20201022_125601_e27525c_develop</judo-meta-liquibase-version>
+        <judo-meta-openapi-version>1.0.0.20201022_125544_e392ecc_develop</judo-meta-openapi-version>
         <judo-meta-query-version>1.0.0.20200629_205136_2b62fd9_develop</judo-meta-query-version>
         <judo-meta-ui-version>1.0.0.20200630_022113_f0e320a_develop</judo-meta-ui-version>
 
-        <judo-script-codegen-version>1.1.0.20201009_153825_4ade2d1_develop</judo-script-codegen-version>
-        <judo-jql-ide-eclipse-version>1.1.0.20201009_151003_bcc9c68_develop</judo-jql-ide-eclipse-version>
-        <judo-jcl-ide-eclipse-version>1.1.0.20201009_153955_5d319bf_develop</judo-jcl-ide-eclipse-version>
+        <judo-script-codegen-version>1.1.0.20201022_133115_56db73f_develop</judo-script-codegen-version>
+        <judo-jql-ide-eclipse-version>1.1.0.20201022_131931_c49acf7_develop</judo-jql-ide-eclipse-version>
+        <judo-jcl-ide-eclipse-version>1.1.0.20201022_133348_ac671b5_develop</judo-jcl-ide-eclipse-version>
 
     </properties>
     <prerequisites>
