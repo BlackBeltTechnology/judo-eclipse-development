@@ -348,6 +348,11 @@
 	  </location>
 
 	  <location includeAllPlatforms="false" includeConfigurePhase="true" includeMode="planner" includeSource="true" type="InstallableUnit">
+		  <repository location="https://nexus.judo.technology/repository/p2/judo-meta-keycloak/1.0.0.20201030_124658_beea690_develop"/>
+		  <unit id="hu.blackbelt.judo.meta.keycloak.feature.feature.group" version="0.0.0"/>
+	  </location>
+
+	  <location includeAllPlatforms="false" includeConfigurePhase="true" includeMode="planner" includeSource="true" type="InstallableUnit">
 		  <repository location="https://nexus.judo.technology/repository/p2/judo-meta-liquibase/1.0.0.20201022_125601_e27525c_develop"/>
 		  <unit id="hu.blackbelt.judo.meta.liquibase.feature.feature.group" version="0.0.0"/>
 	  </location>
