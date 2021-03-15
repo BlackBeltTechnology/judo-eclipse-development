@@ -101,32 +101,6 @@
 		  <unit id="org.eclipse.emf.transaction.feature.group" version="0.0.0"/>
 		  <unit id="org.eclipse.emf.validation.feature.group" version="0.0.0"/>
 		  <unit id="org.eclipse.emf.workspace.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.epsilon.concordance.dependencies.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.epsilon.concordance.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.epsilon.core.dependencies.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.epsilon.core.dt.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.epsilon.core.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.epsilon.emc.graphml.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.epsilon.emc.spreadsheets.dependencies.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.epsilon.emc.spreadsheets.excel.dependencies.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.epsilon.emc.spreadsheets.excel.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.epsilon.emc.spreadsheets.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.epsilon.emc.spreadsheets.google.dependencies.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.epsilon.emc.spreadsheets.google.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.epsilon.emf.dt.dependencies.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.epsilon.emf.dt.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.epsilon.emf.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.epsilon.eunit.dt.emf.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.epsilon.evl.emf.validation.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.epsilon.ewl.emf.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.epsilon.ewl.gmf.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.epsilon.hutn.dependencies.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.epsilon.hutn.dt.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.epsilon.hutn.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.epsilon.simulink.dt.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.epsilon.simulink.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.epsilon.uml.dt.feature.feature.group" version="0.0.0"/>
-		  <unit id="org.eclipse.epsilon.uml.feature.feature.group" version="0.0.0"/>
 		  <unit id="org.eclipse.equinox.executable.feature.group" version="0.0.0"/>
 		  <unit id="org.eclipse.equinox.p2.core.feature.feature.group" version="0.0.0"/>
 		  <unit id="org.eclipse.equinox.p2.core.feature.source.feature.group" version="0.0.0"/>
