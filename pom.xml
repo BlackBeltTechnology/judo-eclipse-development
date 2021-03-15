@@ -68,10 +68,10 @@
         <judo-meta-measure-version>1.0.0.20210315_014624_6e19265_develop</judo-meta-measure-version>
         <judo-meta-liquibase-version>1.0.0.20210315_014553_7eddb1f_develop</judo-meta-liquibase-version>
         <judo-meta-openapi-version>1.0.0.20210315_015358_7101d5a_develop</judo-meta-openapi-version>
-        <judo-meta-query-version>1.0.0.20210313_104517_7360a49_feature_JNG_2563_AddParallelExecution</judo-meta-query-version>
+        <judo-meta-query-version>1.0.0.20210315_015424_b4940ba_develop</judo-meta-query-version>
         <judo-meta-ui-version>1.0.0.20210315_015423_2f56b43_develop</judo-meta-ui-version>
         <judo-meta-keycloak-version>1.0.0.20210315_015432_bc7f295_develop</judo-meta-keycloak-version>
-        <judo-tatami-p2-version>1.0.0.20210314_204230_9f1d657_feature_JNG_2563_AddParallelExecution</judo-tatami-p2-version>
+        <judo-tatami-p2-version>1.0.0.20210315_030248_fe27d39_develop</judo-tatami-p2-version>
 
         <judo-script-codegen-version>1.1.0.20210315_023826_e3599b5_develop</judo-script-codegen-version>
         <judo-jql-ide-eclipse-version>1.1.0.20210315_023339_b9cfd6d_develop</judo-jql-ide-eclipse-version>
