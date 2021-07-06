@@ -11,6 +11,8 @@
 	  <location includeAllPlatforms="false" includeConfigurePhase="true" includeMode="planner" includeSource="true" type="InstallableUnit">
 		  <repository location="https://download.eclipse.org/tools/orbit/downloads/drops/R20200224183213/repository"/>
 		  <unit id="org.apache.commons.lang3" version="3.1.0.v201403281430"/>
+		  <unit id="com.google.guava" version="27.1.0.v20190517-1946"/>
+		  <unit id="javax.xml.bind" version="2.2.0.v201105210648"/>
 	  </location>
 
 	  <location includeAllPlatforms="false" includeConfigurePhase="true" includeMode="planner" includeSource="true" type="InstallableUnit">
