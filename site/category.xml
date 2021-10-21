@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<site>
+   <description>
+      To install these features, point Eclipse at this site.
+   </description>
+   <feature id="hu.blackbelt.judo.eclipse.development.feature">
+      <category name="development"/>
+   </feature>
+   <category-def name="development" label="JUDO Development Features">
+      <description>
+         Development Update Site: contains all features in this build.
+      </description>
+   </category-def>
+
+   <feature id="hu.blackbelt.judo.eclipse.development.source">
+      <category name="development_source"/>
+   </feature>
+   <category-def name="development_source" label="JUDO Development Fetaure Source">
+      <description>
+         Development source code.
+      </description>
+   </category-def>
+
+   <!--
+   <repository-reference location="https://nexus.judo.technology/repository/p2/emf-genmodel-generator/1111" enabled="true" />
+   <repository-reference location="https://nexus.judo.technology/repository/p2/judo-genmodel-generator/1111" enabled="true" />
+   <repository-reference location="https://nexus.judo.technology/repository/p2/epsilon-runtime-eclipse/1111" enabled="true" />
+   <repository-reference location="https://nexus.judo.technology/repository/p2/judo-meta-jql/1111" enabled="true" />
+   <repository-reference location=" https://nexus.judo.technology/repository/p2/judo-meta-jcl/1111" enabled="true" />
+   <repository-reference location="https://nexus.judo.technology/repository/p2/judo-meta-esm/1111" enabled="true" />
+   <repository-reference location="https://nexus.judo.technology/repository/p2/judo-meta-expression/1111" enabled="true" />
+   <repository-reference location="https://nexus.judo.technology/repository/p2/judo-meta-script/1111" enabled="true" />
+   <repository-reference location="https://nexus.judo.technology/repository/p2/judo-meta-measure/1111" enabled="true" />
+   <repository-reference location="https://nexus.judo.technology/repository/p2/judo-meta-asm/1111" enabled="true" />
+   <repository-reference location="https://nexus.judo.technology/repository/p2/judo-meta-psm/1111" enabled="true" />
+   <repository-reference location="https://nexus.judo.technology/repository/p2/judo-meta-query/1111" enabled="true" />
+   <repository-reference location="https://nexus.judo.technology/repository/p2/judo-meta-ui/1111" enabled="true" />
+   <repository-reference location="https://nexus.judo.technology/repository/p2/judo-meta-rdbms/1111" enabled="true" />
+   <repository-reference location="https://nexus.judo.technology/repository/p2/judo-meta-openapi/1111" enabled="true" />
+   <repository-reference location="https://nexus.judo.technology/repository/p2/judo-meta-keycloak/1111" enabled="true" />
+   <repository-reference location="https://nexus.judo.technology/repository/p2/judo-meta-liquibase/1111" enabled="true" />
+   <repository-reference location="https://nexus.judo.technology/repository/p2/p2-swagger/1111" enabled="true" />
+   <repository-reference location="https://nexus.judo.technology/repository/p2/judo-platform-eclipse/1111" enabled="true" />
+   <repository-reference location="https://nexus.judo.technology/repository/p2/judo-jcl-ide-eclipse/1111" enabled="true" />
+   <repository-reference location="https://nexus.judo.technology/repository/p2/judo-jql-ide-eclipse/1111" enabled="true" />
+   <repository-reference location="https://nexus.judo.technology/repository/p2/judo-script-codegen/1111" enabled="true" />
+   <repository-reference location="https://nexus.judo.technology/repository/p2/judo-tatami-p2/1111" enabled="true" />
+   <repository-reference location="https://nexus.judo.technology/repository/p2/judo-esm-ui-preview/1111" enabled="true" />
+   -->
+</site>

@@ -5,8 +5,7 @@
     <parent>
         <groupId>hu.blackbelt.judo.eclipse.develop</groupId>
         <artifactId>hu.blackbelt.judo.eclipse.development</artifactId>
-        <version>1.0.0-SNAPSHOT</version>
-        <relativePath>../</relativePath>
+        <version>${revision}</version>
     </parent>
     <artifactId>hu.blackbelt.judo.eclipse.development.targetdefinition</artifactId>
     <packaging>eclipse-target-definition</packaging>
