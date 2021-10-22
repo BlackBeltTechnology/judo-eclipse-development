@@ -135,8 +135,8 @@ jobs:
 
       - name: Release P2 (parallel uoload)
         run: |-
-          export BASE_URL=https://nexus.judo.technology/repository/p2-judong/judo-epp-common/${{ steps.version.outputs.version }}
-          export REPOSITORY_DIR=./common-site/target/repository
+          export BASE_URL=https://nexus.judo.technology/repository/p2-judong/judo-eclipse-development/${{ steps.version.outputs.version }}
+          export REPOSITORY_DIR=./site/target/repository
           export USERNAME=${{ secrets.JUDONG_NEXUS_USERNAME }}
           export PASSWORD=${{ secrets.JUDONG_NEXUS_PASSWORD }}
           export NUM_OF_PROC=6
@@ -155,13 +155,6 @@ jobs:
 
           find $REPOSITORY_DIR -type f -print0 | xargs -0 -I file echo "file" | cut -c$REP_DIR_LEN- | xargs -P $NUM_OF_PROC -I {} bash -c 'callUpload "$@"' _ {} 
 
-
-#    - blackbelttechnology/parallel-upload@1.0.2:
-#      url:      ${JUDONG_P2_UPSTREAM}/judo-epp-common/${VERSION_NUMBER}
-#      path:     ${WERCKER_SOURCE_DIR}/common-site/target/repository
-#      username: ${JUDONG_NEXUS_USERNAME}
-#      password: ${JUDONG_NEXUS_PASSWORD}
-#      proc:     "6"
 
 #      - name: Release P2
 #        run: |-

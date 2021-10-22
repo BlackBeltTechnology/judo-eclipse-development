@@ -3,48 +3,101 @@
    <description>
       To install these features, point Eclipse at this site.
    </description>
-   <feature id="hu.blackbelt.judo.eclipse.development.feature">
-      <category name="development"/>
+   <feature id="hu.blackbelt.judo.esm.ui.preview.feature">
+      <category name="designer-development"/>
    </feature>
-   <category-def name="development" label="JUDO Development Features">
+   <feature id="hu.blackbelt.judo.esm.ui.preview.feature">
+      <category name="designer-development"/>
+   </feature>
+   <feature id="hu.blackbelt.judo.jcl.ide.eclipse.feature">
+      <category name="designer-development"/>
+   </feature>
+   <feature id="hu.blackbelt.judo.jql.ide.eclipse.feature">
+      <category name="designer-development"/>
+   </feature>
+   <feature id="hu.blackbelt.judo.meta.asm.feature">
+      <category name="runtime-development"/>
+   </feature>
+   <feature id="hu.blackbelt.judo.meta.esm.designer.feature">
+      <category name="designer-development"/>
+   </feature>
+   <feature id="hu.blackbelt.judo.meta.esm.feature">
+      <category name="designer-development"/>
+   </feature>
+   <feature id="hu.blackbelt.judo.meta.expression.adapter.asm.feature">
+      <category name="runtime-development"/>
+   </feature>
+   <feature id="hu.blackbelt.judo.meta.expression.adapter.esm.feature">
+      <category name="designer-development"/>
+   </feature>
+   <feature id="hu.blackbelt.judo.meta.expression.builder.jql.asm.feature">
+      <category name="runtime-development"/>
+   </feature>
+   <feature id="hu.blackbelt.judo.meta.expression.builder.jql.feature">
+      <category name="runtime-development"/>
+   </feature>
+   <feature id="hu.blackbelt.judo.meta.expression.feature">
+      <category name="designer-development"/>
+   </feature>
+   <feature id="hu.blackbelt.judo.meta.jcl.feature">
+      <category name="designer-development"/>
+   </feature>
+   <feature id="hu.blackbelt.judo.meta.jcl.ide.feature">
+      <category name="designer-development"/>
+   </feature>
+   <feature id="hu.blackbelt.judo.meta.jql.feature">
+      <category name="designer-development"/>
+   </feature>
+   <feature id="hu.blackbelt.judo.meta.jql.ide.feature">
+      <category name="designer-development"/>
+   </feature>
+   <feature id="hu.blackbelt.judo.meta.keycloak.feature">
+      <category name="runtime-development"/>
+   </feature>
+   <feature id="hu.blackbelt.judo.meta.liquibase.feature">
+      <category name="runtime-development"/>
+   </feature>
+   <feature id="hu.blackbelt.judo.meta.measure.feature">
+      <category name="designer-development"/>
+   </feature>
+   <feature id="hu.blackbelt.judo.meta.openapi.feature">
+      <category name="runtime-development"/>
+   </feature>
+   <feature id="hu.blackbelt.judo.meta.psm.feature">
+      <category name="runtime-development"/>
+   </feature>
+   <feature id="hu.blackbelt.judo.meta.query.feature">
+      <category name="runtime-development"/>
+   </feature>
+   <feature id="hu.blackbelt.judo.meta.rdbms.feature">
+      <category name="runtime-development"/>
+   </feature>
+   <feature id="hu.blackbelt.judo.meta.script.adapter.esm.feature">
+      <category name="runtime-development"/>
+   </feature>
+   <feature id="hu.blackbelt.judo.meta.script.builder.jcl.feature">
+      <category name="runtime-development"/>
+   </feature>
+   <feature id="hu.blackbelt.judo.meta.script.feature">
+      <category name="runtime-development"/>
+   </feature>
+   <feature id="hu.blackbelt.judo.meta.ui.feature">
+      <category name="designer-development"/>
+   </feature>
+   <feature id="hu.blackbelt.judo.script.codegen.feature">
+      <category name="runtime-development"/>
+   </feature>
+   <feature id="hu.blackbelt.judo.tatami.esm2ui.feature">
+      <category name="designer-development"/>
+   </feature>
+   <category-def name="designer-development" label="JUDO Designer Features (Essential features for Designer development)">
       <description>
-         Development Update Site: contains all features in this build.
+         Required features to develop JUDO Designer
       </description>
    </category-def>
-
-   <feature id="hu.blackbelt.judo.eclipse.development.source">
-      <category name="development_source"/>
-   </feature>
-   <category-def name="development_source" label="JUDO Development Fetaure Source">
+   <category-def name="runtime-development" label="JUDO Runtime Features (Not required for Designer development)">
       <description>
-         Development source code.
+         Features to develop Runtime
       </description>
    </category-def>
-
-   <!--
-   <repository-reference location="https://nexus.judo.technology/repository/p2/emf-genmodel-generator/1111" enabled="true" />
-   <repository-reference location="https://nexus.judo.technology/repository/p2/judo-genmodel-generator/1111" enabled="true" />
-   <repository-reference location="https://nexus.judo.technology/repository/p2/epsilon-runtime-eclipse/1111" enabled="true" />
-   <repository-reference location="https://nexus.judo.technology/repository/p2/judo-meta-jql/1111" enabled="true" />
-   <repository-reference location=" https://nexus.judo.technology/repository/p2/judo-meta-jcl/1111" enabled="true" />
-   <repository-reference location="https://nexus.judo.technology/repository/p2/judo-meta-esm/1111" enabled="true" />
-   <repository-reference location="https://nexus.judo.technology/repository/p2/judo-meta-expression/1111" enabled="true" />
-   <repository-reference location="https://nexus.judo.technology/repository/p2/judo-meta-script/1111" enabled="true" />
-   <repository-reference location="https://nexus.judo.technology/repository/p2/judo-meta-measure/1111" enabled="true" />
-   <repository-reference location="https://nexus.judo.technology/repository/p2/judo-meta-asm/1111" enabled="true" />
-   <repository-reference location="https://nexus.judo.technology/repository/p2/judo-meta-psm/1111" enabled="true" />
-   <repository-reference location="https://nexus.judo.technology/repository/p2/judo-meta-query/1111" enabled="true" />
-   <repository-reference location="https://nexus.judo.technology/repository/p2/judo-meta-ui/1111" enabled="true" />
-   <repository-reference location="https://nexus.judo.technology/repository/p2/judo-meta-rdbms/1111" enabled="true" />
-   <repository-reference location="https://nexus.judo.technology/repository/p2/judo-meta-openapi/1111" enabled="true" />
-   <repository-reference location="https://nexus.judo.technology/repository/p2/judo-meta-keycloak/1111" enabled="true" />
-   <repository-reference location="https://nexus.judo.technology/repository/p2/judo-meta-liquibase/1111" enabled="true" />
-   <repository-reference location="https://nexus.judo.technology/repository/p2/p2-swagger/1111" enabled="true" />
-   <repository-reference location="https://nexus.judo.technology/repository/p2/judo-platform-eclipse/1111" enabled="true" />
-   <repository-reference location="https://nexus.judo.technology/repository/p2/judo-jcl-ide-eclipse/1111" enabled="true" />
-   <repository-reference location="https://nexus.judo.technology/repository/p2/judo-jql-ide-eclipse/1111" enabled="true" />
-   <repository-reference location="https://nexus.judo.technology/repository/p2/judo-script-codegen/1111" enabled="true" />
-   <repository-reference location="https://nexus.judo.technology/repository/p2/judo-tatami-p2/1111" enabled="true" />
-   <repository-reference location="https://nexus.judo.technology/repository/p2/judo-esm-ui-preview/1111" enabled="true" />
-   -->
 </site>
