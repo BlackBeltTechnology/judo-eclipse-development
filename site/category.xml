@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<site>
+   <description>
+      To install these features, point Eclipse at this site.
+   </description>
+   <feature id="hu.blackbelt.judo.esm.ui.preview.feature">
+      <category name="designer-development"/>
+   </feature>
+   <feature id="hu.blackbelt.judo.esm.ui.preview.feature">
+      <category name="designer-development"/>
+   </feature>
+   <feature id="hu.blackbelt.judo.jcl.ide.eclipse.feature">
+      <category name="designer-development"/>
+   </feature>
+   <feature id="hu.blackbelt.judo.jql.ide.eclipse.feature">
+      <category name="designer-development"/>
+   </feature>
+   <feature id="hu.blackbelt.judo.meta.asm.feature">
+      <category name="runtime-development"/>
+   </feature>
+   <feature id="hu.blackbelt.judo.meta.esm.designer.feature">
+      <category name="designer-development"/>
+   </feature>
+   <feature id="hu.blackbelt.judo.meta.esm.feature">
+      <category name="designer-development"/>
+   </feature>
+   <feature id="hu.blackbelt.judo.meta.expression.adapter.asm.feature">
+      <category name="runtime-development"/>
+   </feature>
+   <feature id="hu.blackbelt.judo.meta.expression.adapter.esm.feature">
+      <category name="designer-development"/>
+   </feature>
+   <feature id="hu.blackbelt.judo.meta.expression.builder.jql.asm.feature">
+      <category name="runtime-development"/>
+   </feature>
+   <feature id="hu.blackbelt.judo.meta.expression.builder.jql.feature">
+      <category name="runtime-development"/>
+   </feature>
+   <feature id="hu.blackbelt.judo.meta.expression.feature">
+      <category name="designer-development"/>
+   </feature>
+   <feature id="hu.blackbelt.judo.meta.jcl.feature">
+      <category name="designer-development"/>
+   </feature>
+   <feature id="hu.blackbelt.judo.meta.jcl.ide.feature">
+      <category name="designer-development"/>
+   </feature>
+   <feature id="hu.blackbelt.judo.meta.jql.feature">
+      <category name="designer-development"/>
+   </feature>
+   <feature id="hu.blackbelt.judo.meta.jql.ide.feature">
+      <category name="designer-development"/>
+   </feature>
+   <feature id="hu.blackbelt.judo.meta.keycloak.feature">
+      <category name="runtime-development"/>
+   </feature>
+   <feature id="hu.blackbelt.judo.meta.liquibase.feature">
+      <category name="runtime-development"/>
+   </feature>
+   <feature id="hu.blackbelt.judo.meta.measure.feature">
+      <category name="designer-development"/>
+   </feature>
+   <feature id="hu.blackbelt.judo.meta.openapi.feature">
+      <category name="runtime-development"/>
+   </feature>
+   <feature id="hu.blackbelt.judo.meta.psm.feature">
+      <category name="runtime-development"/>
+   </feature>
+   <feature id="hu.blackbelt.judo.meta.query.feature">
+      <category name="runtime-development"/>
+   </feature>
+   <feature id="hu.blackbelt.judo.meta.rdbms.feature">
+      <category name="runtime-development"/>
+   </feature>
+   <feature id="hu.blackbelt.judo.meta.script.adapter.esm.feature">
+      <category name="runtime-development"/>
+   </feature>
+   <feature id="hu.blackbelt.judo.meta.script.builder.jcl.feature">
+      <category name="runtime-development"/>
+   </feature>
+   <feature id="hu.blackbelt.judo.meta.script.feature">
+      <category name="runtime-development"/>
+   </feature>
+   <feature id="hu.blackbelt.judo.meta.ui.feature">
+      <category name="designer-development"/>
+   </feature>
+   <feature id="hu.blackbelt.judo.script.codegen.feature">
+      <category name="runtime-development"/>
+   </feature>
+   <feature id="hu.blackbelt.judo.tatami.esm2ui.feature">
+      <category name="designer-development"/>
+   </feature>
+   <category-def name="designer-development" label="JUDO Designer Features (Essential features for Designer development)">
+      <description>
+         Required features to develop JUDO Designer
+      </description>
+   </category-def>
+   <category-def name="runtime-development" label="JUDO Runtime Features (Not required for Designer development)">
+      <description>
+         Features to develop Runtime
+      </description>
+   </category-def>
+</site>
