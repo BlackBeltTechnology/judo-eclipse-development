@@ -191,6 +191,26 @@ jobs:
           repo-token: ${{ secrets.GITHUB_TOKEN }}
           tag: v${{ steps.version.outputs.version }}
 
+      - name: Create Github Release
+        id: create_github_release
+        uses: actions/create-release@v1
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          tag_name: v${{ steps.version.outputs.version }}
+          release_name: Release v${{ steps.version.outputs.version }}
+          body: |-
+            **P2 Update Site:** 
+
+            https://nexus.judo.technology/repository/p2/judo-eclipse-development/${{ steps.version.outputs.version }}
+
+            Browse in Nexus:
+
+            https://nexus.judo.technology/#browse/browse:p2:judo-eclipse-development%2F${{ steps.version.outputs.version }}
+
+          draft: true
+          prerelease: true
+
       - name: Send message to skype
         uses: Eloco/docker-action-send-skype@v2
         if: always()
