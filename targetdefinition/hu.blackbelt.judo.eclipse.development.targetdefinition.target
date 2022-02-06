@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
 <?pde?>
-<target includeMode="feature" name="hu.blackbelt.judo.eclipse.development.targetdefinition.target" sequenceNumber="1644159441634">
+<target includeMode="feature" name="hu.blackbelt.judo.eclipse.development.targetdefinition.target" sequenceNumber="1644177291413">
   <locations>
 	  <!--
 	  <location includeAllPlatforms="false" includeConfigurePhase="true" includeMode="planner" includeSource="true" type="InstallableUnit">
@@ -338,7 +338,7 @@
 	  </location>
 
       <location includeAllPlatforms="false" includeConfigurePhase="true" includeMode="planner" includeSource="true" type="InstallableUnit">
-  		  <repository location="https://nexus.judo.technology/repository/p2/judo-esm-ui-preview/1.0.0.20220204_235637_9127dfce_feature_JNG_3516_UpdateEclipse"/>
+  		  <repository location="https://nexus.judo.technology/repository/p2/judo-esm-ui-preview/1.0.0.20220206_194822_32bb5294_feature_JNG_3516_UpdateEclipse"/>
 	      <unit id="hu.blackbelt.judo.esm.ui.preview.feature.feature.group" version="0.0.0"/>
       </location>
 

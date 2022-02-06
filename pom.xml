@@ -58,7 +58,7 @@
         <judo-genmodel-generator-version>1.0.1.20220206_145011_74bc3442_feature_JNG_3516_UpdateEclipse</judo-genmodel-generator-version>
 
         <judo-platform-eclipse-version>1.0.0.20220125_214337_d84ed1b5_develop</judo-platform-eclipse-version>
-        <judo-esm-ui-preview-version>1.0.0.20220204_235637_9127dfce_feature_JNG_3516_UpdateEclipse</judo-esm-ui-preview-version>
+        <judo-esm-ui-preview-version>1.0.0.20220206_194822_32bb5294_feature_JNG_3516_UpdateEclipse</judo-esm-ui-preview-version>
 
         <judo-meta-rdbms-version>1.0.0.20211026_224345_db707b30_develop</judo-meta-rdbms-version>
         <judo-meta-esm-version>1.1.0.20220125_092550_53412789_develop</judo-meta-esm-version>
