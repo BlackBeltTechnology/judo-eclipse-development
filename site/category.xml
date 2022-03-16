@@ -90,6 +90,15 @@
    <feature id="hu.blackbelt.judo.tatami.esm2ui.feature">
       <category name="designer-development"/>
    </feature>
+   <feature id="hu.blackbelt.eclipse.emf.genmodel.generator.feature">
+      <category name="development-tools"/>
+   </feature>
+   <feature id="hu.blackbelt.judo.eclipse.emf.genmodel.generator.feature">
+      <category name="development-tools"/>
+   </feature>
+   <feature id="hu.blackbelt.epsilon.runtime.feature">
+      <category name="epsilon-runtime"/>
+   </feature>
    <category-def name="designer-development" label="JUDO Designer Features (Essential features for Designer development)">
       <description>
          Required features to develop JUDO Designer
@@ -98,6 +107,16 @@
    <category-def name="runtime-development" label="JUDO Runtime Features (Not required for Designer development)">
       <description>
          Features to develop Runtime
+      </description>
+   </category-def>
+   <category-def name="development-tools" label="Development tools for JUDO metamodels">
+      <description>
+         Meta models projekt contains some special genmodel features.
+      </description>
+   </category-def>
+   <category-def name="epsilon-runtime" label="Epsilon Runtime">
+      <description>
+         Special wrapped epsilon runtme for JUDO model pipeline
       </description>
    </category-def>
 </site>
