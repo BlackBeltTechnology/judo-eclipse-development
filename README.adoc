@@ -12,7 +12,7 @@ It is aggregated p2 install site for JUDO metamodels and tools.
 
 == Contributing to the project
 
-Everyone is welcome to contribute to epsilon-runtime! As a starter, please read the corresponding link:CONTRIBUTING.adoc[CONTRIBUTING] guide for details!
+Everyone is welcome to contribute to judo-eclipse-development! As a starter, please read the corresponding link:CONTRIBUTING.adoc[CONTRIBUTING] guide for details!
 
 
 == License
