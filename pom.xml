@@ -72,7 +72,7 @@
         <judo-meta-expression-esm-version>1.0.1</judo-meta-expression-esm-version>
 
         <judo-meta-measure-version>1.0.0</judo-meta-measure-version>
-        <judo-meta-liquibase-version>1.0.1</judo-meta-liquibase-version>
+        <judo-meta-liquibase-version>1.0.0</judo-meta-liquibase-version>
         <judo-meta-openapi-version>1.0.0</judo-meta-openapi-version>
         <judo-meta-query-version>1.0.0</judo-meta-query-version>
         <judo-meta-ui-version>1.0.0</judo-meta-ui-version>
@@ -450,19 +450,6 @@
                             <autoReleaseAfterClose>true</autoReleaseAfterClose>
                             <stagingProgressTimeoutMinutes>15</stagingProgressTimeoutMinutes>
                         </configuration>
-                    </plugin>
-
-                    <plugin>
-                        <groupId>org.apache.maven.plugins</groupId>
-                        <artifactId>maven-source-plugin</artifactId>
-                        <executions>
-                            <execution>
-                                <id>attach-sources</id>
-                                <goals>
-                                    <goal>jar-no-fork</goal>
-                                </goals>
-                            </execution>
-                        </executions>
                     </plugin>
                 </plugins>
             </build>
