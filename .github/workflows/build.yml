@@ -11,7 +11,7 @@ jobs:
   build:
     name: ⏳ Build, test and deploy artifacts
     runs-on: judong
-    timeout-minutes: 30
+    timeout-minutes: 120
     env:
       SIGN_KEY_ID: ${{ secrets.GPG_KEYNAME }}
       SIGN_KEY_PASS: ${{ secrets.GPG_PASSPHRASE }}
@@ -112,7 +112,7 @@ jobs:
           ./mvnw -B -Dstyle.color=always \
           -Dtycho.mode=maven  \
           -P update-target-versions \
-          -f ./targetdefinition/pom.xml \
+          -f ./common-targetdefinition/pom.xml \
           install
 
       - name: 🚧 Set tycho version
@@ -132,10 +132,10 @@ jobs:
           deploy
 
       # Phase 2 - Deploy to P2
-      - name: Release P2 (parallel uoload)
+      - name: 🎁 Release P2 (parallel uoload)
         run: |-
-          export BASE_URL=https://nexus.judo.technology/repository/p2-judong/judo-eclipse-development/${{ steps.version.outputs.version }}
-          export REPOSITORY_DIR=./site/target/repository
+          export BASE_URL=https://nexus.judo.technology/repository/p2-judong/judo-epp-common/${{ steps.version.outputs.version }}
+          export REPOSITORY_DIR=./common-site/target/repository
           export USERNAME=${{ secrets.JUDONG_NEXUS_USERNAME }}
           export PASSWORD=${{ secrets.JUDONG_NEXUS_PASSWORD }}
           export NUM_OF_PROC=6
@@ -154,7 +154,6 @@ jobs:
 
           find $REPOSITORY_DIR -type f -print0 | xargs -0 -I file echo "file" | cut -c$REP_DIR_LEN- | xargs -P $NUM_OF_PROC -I {} bash -c 'callUpload "$@"' _ {} 
 
-          
       # Phase 3 - Build and deploy to maven central
       - name: 🎁 Deploy with Maven (central)
         if: ${{ always() && startsWith(github.head_ref, 'release') && job.status == 'success' }}
@@ -166,12 +165,13 @@ jobs:
           -Dmaven.test.skip=true \
           deploy
 
+          
 #      - name: 🔎 Sonar Metrics
 #        if: steps.context.outputs.branch == 'develop'
 #        continue-on-error: true
 #        run: |-
 #          ./mvnw -B -Dstyle.color=always \
-#          -Dsonar.projectKey=judo-eclipse-development \
+#          -Dsonar.projectKey=judo-epp-common \
 #          -Dsonar.host.url=https://sonar.judo.technology \
 #          -Dsonar.login=${{ secrets.JUDO_SONAR_TOKEN }} \
 #          sonar:sonar
