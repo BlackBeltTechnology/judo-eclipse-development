@@ -624,7 +624,7 @@
                         <artifactId>wagon-maven-plugin</artifactId>
                         <executions>
                             <execution>
-                                <id>upload-repository-version</id>
+                                <id>upload-repository-given-version</id>
                                 <phase>deploy</phase>
                                 <goals>
                                     <goal>upload</goal>
@@ -641,7 +641,7 @@
 
                             <execution>
                                 <!-- TODO: Delete old version -->
-                                <id>upload-repository-develop</id>
+                                <id>upload-repository-develop-version</id>
                                 <phase>deploy</phase>
                                 <goals>
                                     <goal>upload</goal>
