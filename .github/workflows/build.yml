@@ -147,6 +147,13 @@ jobs:
           find $REPOSITORY_DIR -type f -print0 | xargs -0 -I file echo "file" | cut -c$REP_DIR_LEN- | xargs -P $NUM_OF_PROC -I {} bash -c 'callUpload "$@"' _ {} 
 
           export BASE_URL=https://nexus.judo.technology/repository/p2-judong/judo-eclipse-development/develop
+
+          curl -X DELETE --insecure \
+                                             --silent \
+                                             --output /dev/null \
+                                             --user "$USERNAME:$PASSWORD" \
+                                             $BASE_URL
+          
           find $REPOSITORY_DIR -type f -print0 | xargs -0 -I file echo "file" | cut -c$REP_DIR_LEN- | xargs -P $NUM_OF_PROC -I {} bash -c 'callUpload "$@"' _ {} 
 
       # Phase 3 - Build and deploy to maven central
