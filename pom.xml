@@ -109,6 +109,12 @@
         </repository>
 
         <repository>
+            <id>judo-meta-psm</id>
+            <url>mvn:hu.blackbelt.judo.meta:hu.blackbelt.judo.meta.psm.site:${judo-meta-psm-version}:zip</url>
+            <layout>p2</layout>
+        </repository>
+
+        <repository>
             <id>judo-meta-esm</id>
             <url>mvn:hu.blackbelt.judo.meta:hu.blackbelt.judo.meta.esm.site:${judo-meta-esm-version}:zip</url>
             <layout>p2</layout>
@@ -129,6 +135,12 @@
         <repository>
             <id>judo-meta-expression-esm</id>
             <url>mvn:hu.blackbelt.judo.meta:hu.blackbelt.judo.meta.expression.esm.site:${judo-meta-expression-esm-version}:zip</url>
+            <layout>p2</layout>
+        </repository>
+
+        <repository>
+            <id>judo-meta-expression-asm</id>
+            <url>mvn:hu.blackbelt.judo.meta:hu.blackbelt.judo.meta.expression.asm.site:${judo-meta-expression-asm-version}:zip</url>
             <layout>p2</layout>
         </repository>
 
@@ -249,13 +261,6 @@
                 <artifactId>target-platform-configuration</artifactId>
                 <version>${tycho-version}</version>
                 <configuration>
-                    <target>
-                        <artifact>
-                            <groupId>hu.blackbelt.judo.eclipse.develop</groupId>
-                            <artifactId>hu.blackbelt.judo.eclipse.development.targetdefinition</artifactId>
-                            <version>${project.version}</version>
-                        </artifact>
-                    </target>
 					<environments>
 						<environment>
 							<os>linux</os>
@@ -526,7 +531,6 @@
                 </property>
             </activation>
             <modules>
-                <module>targetdefinition</module>
                 <module>site</module>
             </modules>
         </profile>
