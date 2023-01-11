@@ -88,11 +88,6 @@
     <prerequisites>
         <maven>3.5.0</maven>
     </prerequisites>
-
-<!--
-		  <repository location="http://www.genuitec.com/updates/devstyle/ci/"/>
-		  <repository location="https://download.eclipse.org/tools/orbit/downloads/drops/R20200224183213/repository"/>
- -->
  
     <repositories>
         <repository>
