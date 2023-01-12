@@ -50,11 +50,10 @@
         <project-repositoryId>BlackBeltTechnology/judo-eclipse-development</project-repositoryId>
 
         <p2-swagger-version>1.0.4.20220922_010205_ad4c41cf_develop</p2-swagger-version>
-        <judo-eclipse-zulu-jdk-version>11.0.16.20220923_132706_abe61764_develop</judo-eclipse-zulu-jdk-version>
         <judo-epp-common-version>4.26.0.20230110_101424_5c3a7fd3_feature_JNG_4204_Java17</judo-epp-common-version>
 
         <epsilon-runtime-eclipse-version>1.5.4.20230104_100116_1be597ba_develop</epsilon-runtime-eclipse-version>
-        <emf-genmodel-generator-version>1.1.1.20230111_080943_d48524da_feature_JNG_4204_Java17</emf-genmodel-generator-version>
+        <emf-genmodel-generator-version>1.1.1.20230111_082001_20af99b0_feature_JNG_4204_Java17</emf-genmodel-generator-version>
         <judo-genmodel-generator-version>1.1.2.20230111_083018_920c78cc_feature_JNG_4204_Java17</judo-genmodel-generator-version>
 
         <judo-platform-eclipse-version>1.0.0.20220309_142547_a96c82b3_develop</judo-platform-eclipse-version>
