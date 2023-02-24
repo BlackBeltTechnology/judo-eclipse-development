@@ -57,18 +57,18 @@
         <judo-genmodel-generator-version>1.1.2.20230120_213943_e83cbc72_develop</judo-genmodel-generator-version>
 
         <judo-platform-eclipse-version>1.0.0.20220309_142547_a96c82b3_develop</judo-platform-eclipse-version>
-        <judo-esm-ui-preview-version>1.0.0.20230217_050140_b6392994_develop</judo-esm-ui-preview-version>
+        <judo-esm-ui-preview-version>1.0.0.20230224_044146_1f0d2708_develop</judo-esm-ui-preview-version>
 
         <judo-meta-rdbms-version>1.0.2.20230131_041449_d66f45f1_develop</judo-meta-rdbms-version>
         <judo-meta-esm-version>1.1.1.20230216_132639_2e2105e8_develop</judo-meta-esm-version>
         <judo-meta-psm-version>1.2.4.20230207_042332_0fff9a62_develop</judo-meta-psm-version>
         <judo-meta-jql-version>1.0.4.20230131_040907_eb2d118a_develop</judo-meta-jql-version>
-        <judo-meta-jcl-version>1.0.2.20230131_041233_a6a825c7_develop</judo-meta-jcl-version>
-        <judo-meta-script-version>1.0.2.20230217_041024_c4dfbb11_develop</judo-meta-script-version>
+        <judo-meta-jcl-version>1.0.2.20230224_013757_a6a825c7_develop</judo-meta-jcl-version>
+        <judo-meta-script-version>1.0.2.20230224_041000_45fb4743_develop</judo-meta-script-version>
         <judo-meta-asm-version>1.1.4.20230207_041953_d839053d_develop</judo-meta-asm-version>
-        <judo-meta-expression-version>1.0.5.20230201_041534_ffcfa727_develop</judo-meta-expression-version>
-        <judo-meta-expression-asm-version>1.0.5.20230208_080117_b378cd9d_develop</judo-meta-expression-asm-version>
-        <judo-meta-expression-esm-version>1.0.2.20230217_040803_6a8f457e_develop</judo-meta-expression-esm-version>
+        <judo-meta-expression-version>1.0.5.20230223_142148_3596885b_develop</judo-meta-expression-version>
+        <judo-meta-expression-asm-version>1.0.5.20230224_040752_4d4966a4_develop</judo-meta-expression-asm-version>
+        <judo-meta-expression-esm-version>1.0.2.20230224_040753_995e4d60_develop</judo-meta-expression-esm-version>
 
         <judo-meta-measure-version>1.0.2.20230207_042013_39921fb5_develop</judo-meta-measure-version>
         <judo-meta-liquibase-version>1.0.2.20230120_214123_1e502bf2_develop</judo-meta-liquibase-version>
@@ -76,11 +76,11 @@
         <judo-meta-query-version>1.0.3.20230207_071810_16528556_develop</judo-meta-query-version>
         <judo-meta-ui-version>1.0.1.20230213_193724_b9e98a1c_develop</judo-meta-ui-version>
         <judo-meta-keycloak-version>1.0.1.20230207_042024_70975f88_develop</judo-meta-keycloak-version>
-        <judo-tatami-p2-version>1.0.0.20230217_050014_eec5a5cc_develop</judo-tatami-p2-version>
+        <judo-tatami-p2-version>1.0.0.20230224_043858_8f44cd53_develop</judo-tatami-p2-version>
 
-        <judo-script-codegen-version>1.1.0.20230217_041826_4dbc9d70_develop</judo-script-codegen-version>
-        <judo-jql-ide-eclipse-version>1.1.0.20230217_041025_28f1a31f_develop</judo-jql-ide-eclipse-version>
-        <judo-jcl-ide-eclipse-version>1.1.0.20230217_041741_88f086f4_develop</judo-jcl-ide-eclipse-version>
+        <judo-script-codegen-version>1.1.0.20230224_041436_5ce46612_develop</judo-script-codegen-version>
+        <judo-jql-ide-eclipse-version>1.1.0.20230224_040926_aa302387_develop</judo-jql-ide-eclipse-version>
+        <judo-jcl-ide-eclipse-version>1.1.0.20230224_041440_63d21d0f_develop</judo-jcl-ide-eclipse-version>
         <judo-misc-p2-version>1.0.0</judo-misc-p2-version>
 
     </properties>
