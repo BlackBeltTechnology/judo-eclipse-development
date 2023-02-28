@@ -178,6 +178,7 @@ jobs:
 #          -Dsonar.host.url=https://sonar.judo.technology \
 #          -Dsonar.login=${{ secrets.JUDO_SONAR_TOKEN }} \
 #          sonar:sonar
+      
 
 ##########################
 # MAVEN BUILD END
