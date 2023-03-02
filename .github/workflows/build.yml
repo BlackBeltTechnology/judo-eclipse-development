@@ -145,7 +145,9 @@ jobs:
 
       # Phase 2 - Deploy to P2 - develop
       - name: 🎁 Release P2 - develop (parallel uoload)
-        if: ${{ always() && startsWith(github.head_ref, 'develop') && job.status == 'success' }}
+        if:           ${{ always() &&
+          (startsWith(github.head_ref, 'develop') || github.ref == 'refs/heads/develop') &&
+          job.status == 'success' }}
         run: |-
           export BASE_URL=https://nexus.judo.technology/repository/p2-judong/judo-eclipse-development/develop
           curl -X DELETE --insecure \
@@ -219,20 +221,62 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
           toTag: v${{ steps.version.outputs.version }}
+          configurationJson: |
+            {
+              "template": "#{{CHANGELOG}}\n\n<details>\n<summary>Uncategorized</summary>\n\n#{{UNCATEGORIZED}}\n</details>",
+              "categories": [
+                {
+                  "title": "## 🚀 Features",
+                  "labels": ["feature", "enhancement"]
+                },
+                {
+                  "title": "## 🐛 Fixes",
+                  "labels": ["fix"]
+                },
+                {
+                  "title": "## 🧪 Tests",
+                  "labels": ["test"]
+                },
+                {                
+                  "title": "## 💬 Other",
+                  "labels": ["other"]
+                },
+                {
+                  "title": "## 📦 Dependencies",
+                  "labels": ["dependencies"]
+                }
+              ]
+            }
 
-      - name: 📖 Create release
+      - name: Create Github Release
         if: |-
           ${{ always() && 
           (startsWith(github.head_ref, 'develop') || github.ref == 'refs/heads/develop') && 
           job.status == 'success' }}
-        uses: ncipollo/release-action@v1
+        id: create_github_release
+        uses: actions/create-release@v1
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
-          token: ${{ secrets.GITHUB_TOKEN }}
-          name: v${{ steps.version.outputs.version }}
-          tag: v${{ steps.version.outputs.version }}
-          generateReleaseNotes: false
-          body: ${{steps.create_changelog.outputs.changelog}}
-          draft: false
+          tag_name: v${{ steps.version.outputs.version }}
+          release_name: Release v${{ steps.version.outputs.version }}
+          body: |-
+            Download
+            ========
+
+            This download site can be used for JUDO development.
+            It contains installable packages in the following URL's. It can be added
+            in JUDO Architect, Install new software... menu.
+
+            The current version is accessible in
+
+            https://nexus.judo.technology/repository/p2/judo-eclipse-development/${{ steps.version.outputs.version }}
+
+            The latest version (nightly build) can be accessed in the following URL:
+            
+            https://nexus.judo.technology/repository/p2/judo-eclipse-development/develop
+
+          draft: true
           prerelease: true
 
       - name: 🎤 Create message
