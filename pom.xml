@@ -100,6 +100,18 @@
  
     <repositories>
         <repository>
+            <id>eclipse-epsilon</id>
+            <url>http://download.eclipse.org/epsilon/updates/2.4/</url>
+            <layout>p2</layout>
+        </repository>
+
+        <repository>
+            <id>eclipse-orbit</id>
+            <url>https://download.eclipse.org/tools/orbit/downloads/drops/R20230531010532/repository</url>
+            <layout>p2</layout>
+        </repository>
+
+        <repository>
             <id>judo-meta-asm</id>
             <url>mvn:hu.blackbelt.judo.meta:hu.blackbelt.judo.meta.asm.site:${judo-meta-asm-version}:zip</url>
             <layout>p2</layout>
