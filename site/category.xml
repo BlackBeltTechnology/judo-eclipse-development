@@ -3,6 +3,7 @@
    <description>
       To install these features, point Eclipse at this site.
    </description>
+
    <feature id="hu.blackbelt.judo.esm.ui.preview.feature">
       <category name="designer-development"/>
    </feature>
@@ -96,9 +97,11 @@
    <feature id="hu.blackbelt.judo.eclipse.emf.genmodel.generator.feature">
       <category name="development-tools"/>
    </feature>
+   <!--
    <feature id="hu.blackbelt.epsilon.runtime.feature">
       <category name="epsilon-runtime"/>
    </feature>
+   -->
    <category-def name="designer-development" label="JUDO Designer Features (Essential features for Designer development)">
       <description>
          Required features to develop JUDO Designer
@@ -117,6 +120,159 @@
    <category-def name="epsilon-runtime" label="Epsilon Runtime">
       <description>
          Special wrapped epsilon runtme for JUDO model pipeline
+      </description>
+   </category-def>
+
+   <feature url="features/org.eclipse.epsilon.core.feature_2.4.0.qualifier.jar" id="org.eclipse.epsilon.core.feature" version="2.4.0.qualifier">
+      <category name="Epsilon Core"/>
+   </feature>
+   <feature url="features/org.eclipse.epsilon.core.dt.feature_2.4.0.qualifier.jar" id="org.eclipse.epsilon.core.dt.feature" version="2.4.0.qualifier">
+      <category name="Epsilon Core"/>
+   </feature>
+   <feature url="features/org.eclipse.epsilon.emf.feature_2.4.0.qualifier.jar" id="org.eclipse.epsilon.emf.feature" version="2.4.0.qualifier">
+      <category name="Epsilon EMF Integration"/>
+   </feature>
+   <feature url="features/org.eclipse.epsilon.ewl.emf.feature_2.4.0.qualifier.jar" id="org.eclipse.epsilon.ewl.emf.feature" version="2.4.0.qualifier">
+      <category name="Epsilon EMF Integration"/>
+   </feature>
+   <feature url="features/org.eclipse.epsilon.emf.dt.feature_2.4.0.qualifier.jar" id="org.eclipse.epsilon.emf.dt.feature" version="2.4.0.qualifier">
+      <category name="Epsilon EMF Integration"/>
+   </feature>
+   <feature url="features/org.eclipse.epsilon.evl.emf.validation.feature_2.4.0.qualifier.jar" id="org.eclipse.epsilon.evl.emf.validation.feature" version="2.4.0.qualifier">
+      <category name="Epsilon EMF Integration"/>
+   </feature>
+   <feature url="features/org.eclipse.epsilon.eunit.dt.emf.feature_2.4.0.qualifier.jar" id="org.eclipse.epsilon.eunit.dt.emf.feature" version="2.4.0.qualifier">
+      <category name="Epsilon EMF Integration"/>
+   </feature>
+   <feature url="features/org.eclipse.epsilon.uml.dt.feature_2.4.0.qualifier.jar" id="org.eclipse.epsilon.uml.dt.feature" version="2.4.0.qualifier">
+      <category name="Epsilon UML Integration"/>
+   </feature>
+   <feature url="features/org.eclipse.epsilon.uml.feature_2.4.0.qualifier.jar" id="org.eclipse.epsilon.uml.feature" version="2.4.0.qualifier">
+      <category name="Epsilon UML Integration"/>
+   </feature>
+   <feature url="features/org.eclipse.epsilon.simulink.dt.feature_2.4.0.qualifier.jar" id="org.eclipse.epsilon.simulink.dt.feature" version="2.4.0.qualifier">
+      <category name="Epsilon Simulink Integration"/>
+   </feature>
+   <feature url="features/org.eclipse.epsilon.simulink.feature_2.4.0.qualifier.jar" id="org.eclipse.epsilon.simulink.feature" version="2.4.0.qualifier">
+      <category name="Epsilon Simulink Integration"/>
+   </feature>
+   <feature url="features/org.eclipse.epsilon.ewl.gmf.feature_2.4.0.qualifier.jar" id="org.eclipse.epsilon.ewl.gmf.feature" version="2.4.0.qualifier">
+      <category name="Epsilon GMF Integration"/>
+   </feature>
+   <!--
+   <feature url="features/org.eclipse.epsilon.eugenia.feature_2.4.0.qualifier.jar" id="org.eclipse.epsilon.eugenia.feature" version="2.4.0.qualifier">
+      <category name="Epsilon GMF Integration"/>
+   </feature>
+   -->
+   <feature url="features/org.eclipse.epsilon.hutn.feature_2.4.0.qualifier.jar" id="org.eclipse.epsilon.hutn.feature" version="2.4.0.qualifier">
+      <category name="Human Usable Textual Notation (HUTN)"/>
+   </feature>
+   <feature url="features/org.eclipse.epsilon.hutn.dt.feature_2.4.0.qualifier.jar" id="org.eclipse.epsilon.hutn.dt.feature" version="2.4.0.qualifier">
+      <category name="Human Usable Textual Notation (HUTN)"/>
+   </feature>
+   <feature url="features/org.eclipse.epsilon.emc.graphml.feature_2.4.0.qualifier.jar" id="org.eclipse.epsilon.emc.graphml.feature" version="2.4.0.qualifier">
+      <category name="Epsilon EMF Integration"/>
+   </feature>
+   <feature url="features/org.eclipse.epsilon.emc.spreadsheets.google.feature_2.4.0.qualifier.jar" id="org.eclipse.epsilon.emc.spreadsheets.google.feature" version="2.4.0.qualifier">
+      <category name="Epsilon Spreadsheet Integration"/>
+   </feature>
+   <feature url="features/org.eclipse.epsilon.emc.spreadsheets.google.dt.feature_2.4.0.qualifier.jar" id="org.eclipse.epsilon.emc.spreadsheets.google.dt.feature" version="2.4.0.qualifier">
+      <category name="Epsilon Spreadsheet Integration"/>
+   </feature>
+   <feature url="features/org.eclipse.epsilon.emc.spreadsheets.excel.feature_2.4.0.qualifier.jar" id="org.eclipse.epsilon.emc.spreadsheets.excel.feature" version="2.4.0.qualifier">
+      <category name="Epsilon Spreadsheet Integration"/>
+   </feature>
+   <feature url="features/org.eclipse.epsilon.emc.spreadsheets.excel.dt.feature_2.4.0.qualifier.jar" id="org.eclipse.epsilon.emc.spreadsheets.excel.dt.feature" version="2.4.0.qualifier">
+      <category name="Epsilon Spreadsheet Integration"/>
+   </feature>
+   <feature url="features/org.eclipse.epsilon.emc.spreadsheets.feature_2.4.0.qualifier.jar" id="org.eclipse.epsilon.emc.spreadsheets.feature" version="2.4.0.qualifier">
+      <category name="Epsilon Spreadsheet Integration"/>
+   </feature>
+   <feature url="features/org.eclipse.epsilon.flexmi.feature_2.4.0.qualifier.jar" id="org.eclipse.epsilon.flexmi.feature" version="2.4.0.qualifier">
+      <category name="Epsilon EMF Integration"/>
+   </feature>
+   <feature url="features/org.eclipse.epsilon.flexmi.dt.feature_2.4.0.qualifier.jar" id="org.eclipse.epsilon.flexmi.dt.feature" version="2.4.0.qualifier">
+      <category name="Epsilon EMF Integration"/>
+   </feature>
+   <feature url="features/org.eclipse.epsilon.picto.feature_2.4.0.qualifier.jar" id="org.eclipse.epsilon.picto.feature" version="2.4.0.qualifier">
+      <category name="Picto"/>
+   </feature>
+   <feature id="org.eclipse.epsilon.emc.csv.dt.feature">
+      <category name="Epsilon Spreadsheet Integration"/>
+   </feature>
+   <feature id="org.eclipse.epsilon.emc.csv.feature">
+      <category name="Epsilon Spreadsheet Integration"/>
+   </feature>
+   <feature id="org.eclipse.epsilon.emc.html.dt.feature">
+      <category name="Epsilon HTML Integration"/>
+   </feature>
+   <feature id="org.eclipse.epsilon.emc.html.feature">
+      <category name="Epsilon HTML Integration"/>
+   </feature>
+   <feature id="org.eclipse.epsilon.emc.jdt.dt.feature">
+      <category name="Epsilon JDT Integration"/>
+   </feature>
+   <feature id="org.eclipse.epsilon.emc.jdt.feature">
+      <category name="Epsilon JDT Integration"/>
+   </feature>
+   <feature id="org.eclipse.epsilon.sirius.widget.feature">
+      <category name="Epsilon Sirius Integration"/>
+   </feature>
+   <category-def name="Epsilon Core" label="Epsilon Core">
+      <description>
+         Parsers, execution engines, development tools (editors, launch configurations, debuggers etc.) for languages of the Epsilon platform.
+      </description>
+   </category-def>
+   <category-def name="Epsilon EMF Integration" label="Epsilon EMF Integration">
+      <description>
+         Support for managing EMF-based models with languages of the Epsilon platform.
+      </description>
+   </category-def>
+   <category-def name="Picto" label="Picto">
+      <description>
+         Model visualisation via model-to-text transformation.
+      </description>
+   </category-def>
+   <category-def name="Epsilon UML Integration" label="Epsilon UML Integration">
+      <description>
+         Support for managing EMF-based UML models with languages of the Epsilon platform.
+      </description>
+   </category-def>
+   <category-def name="Epsilon Simulink Integration" label="Epsilon Simulink Integration">
+      <description>
+         Support for managing Simulink models with languages of the Epsilon platform.
+      </description>
+   </category-def>
+   <!--
+   <category-def name="Epsilon GMF Integration" label="Epsilon GMF Integration">
+      <description>
+         Support for developing GMF-based editors (EuGENia), and for refactoring models in GMF-based editors using the Epsilon Wizard Language.
+      </description>
+   </category-def>
+   -->
+   <category-def name="Human Usable Textual Notation (HUTN)" label="Human Usable Textual Notation (HUTN)">
+      <description>
+         Parser and development tools for the OMG Human Usable Textual Notation (HUTN).
+      </description>
+   </category-def>
+   <category-def name="Epsilon Spreadsheet Integration" label="Epsilon Spreadsheet Integration">
+      <description>
+         Support for managing spreadsheet models with languages of the Epsilon platform.
+      </description>
+   </category-def>
+   <category-def name="Epsilon HTML Integration" label="Epsilon HTML Integration">
+      <description>
+         Support for managing HTML models with languages of the Epsilon platform.
+      </description>
+   </category-def>
+   <category-def name="Epsilon JDT Integration" label="Epsilon JDT Integration">
+      <description>
+         Support for managing Java source code with languages of the Epsilon platform.
+      </description>
+   </category-def>
+   <category-def name="Epsilon Sirius Integration" label="Epsilon Sirius Integration">
+      <description>
+         Support for embedding Epsilon based editors into Sirius properties views.
       </description>
    </category-def>
 </site>
