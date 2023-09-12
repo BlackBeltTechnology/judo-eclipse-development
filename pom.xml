@@ -50,7 +50,7 @@
         <project-shortname>judo-eclipse-development</project-shortname>
         <project-repositoryId>BlackBeltTechnology/judo-eclipse-development</project-repositoryId>
 
-        <p2-swagger-version>1.0.4.20230816_142315_b01aaada_develop</p2-swagger-version>
+        <swagger-p2-version>1.0.4.20230912_094859_9aa85260_feature_JNG_3193_MoveModules</swagger-p2-version>
         <judo-epp-common-version>4.28.0.20230911_125338_37ffc630_develop</judo-epp-common-version>
 
         <epsilon-runtime-eclipse-version>1.5.4.20230911_125258_f71e1039_develop</epsilon-runtime-eclipse-version>
@@ -73,10 +73,10 @@
 
         <judo-meta-measure-version>1.0.2.20230912_041502_f6084d4a_develop</judo-meta-measure-version>
         <judo-meta-liquibase-version>1.0.2.20230912_040825_32013fff_develop</judo-meta-liquibase-version>
-        <judo-meta-openapi-version>1.0.1.20230912_040819_66e3325d_develop</judo-meta-openapi-version>
+        <judo-meta-openapi-version>1.0.1.20230912_095048_21fb86ba_feature_JNG_3193_MoveModules</judo-meta-openapi-version>
         <judo-meta-query-version>1.0.3.20230912_041507_9f7cac6b_develop</judo-meta-query-version>
         <judo-meta-ui-version>1.1.0.20230912_040825_4f1ff8e4_develop</judo-meta-ui-version>
-        <judo-meta-keycloak-version>1.0.1.20230912_040841_b903c73e_develop</judo-meta-keycloak-version>
+        <judo-meta-keycloak-version>1.0.1.20230912_095051_71225e94_feature_JNG_3193_MoveModules</judo-meta-keycloak-version>
         <judo-tatami-p2-version>1.0.0.20230912_044530_16be3f38_develop</judo-tatami-p2-version>
 
         <judo-script-codegen-version>1.1.0.20230912_043304_c9263ffc_develop</judo-script-codegen-version>
@@ -227,8 +227,8 @@
         </repository>
 
         <repository>
-            <id>p2-swagger</id>
-            <url>mvn:hu.blackbelt.eclipse:p2-swagger:${p2-swagger-version}:zip:site</url>
+            <id>swagger-p2</id>
+            <url>mvn:hu.blackbelt.eclipse:swagger-p2:${swagger-p2-version}:zip:site</url>
             <layout>p2</layout>
         </repository>
 
