@@ -39,8 +39,8 @@
     <properties>
         <revision>1.0.0-SNAPSHOT</revision>
         <qualifier>-SNAPSHOT</qualifier>
-        <maven>3.9.4</maven>
-        <tycho-version>4.0.7</tycho-version>
+        <maven>3.9.9</maven>
+        <tycho-version>4.0.9</tycho-version>
         <tycho-extras-version>${tycho-version}</tycho-extras-version>
         <tycho.scmUrl>scm:git:https://github.com/BlackBeltTechnology/judo-eclipse-development.git</tycho.scmUrl>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
@@ -51,9 +51,9 @@
         <project-repositoryId>BlackBeltTechnology/judo-eclipse-development</project-repositoryId>
 
         <swagger-p2-version>1.0.4.20230913_065313_f6f1485f_develop</swagger-p2-version>
-        <judo-epp-common-version>4.29.0.20240410_065423_a90724bb_develop</judo-epp-common-version>
+        <judo-epp-common-version>4.33.0-SNAPSHOT</judo-epp-common-version>
 
-        <epsilon-runtime-eclipse-version>1.5.4.20240414_042100_3279622b_develop</epsilon-runtime-eclipse-version>
+        <epsilon-runtime-eclipse-version>1.5.4-SNAPSHOT</epsilon-runtime-eclipse-version>
         <emf-genmodel-generator-version>1.1.1.20240410_065331_3400dfa6_develop</emf-genmodel-generator-version>
         <judo-genmodel-generator-version>1.1.2.20240410_075618_a6090f79_develop</judo-genmodel-generator-version>
 
@@ -102,7 +102,7 @@
     <repositories>
         <repository>
             <id>eclipse-epsilon</id>
-            <url>http://download.eclipse.org/epsilon/updates/2.4/</url>
+            <url>http://download.eclipse.org/epsilon/updates/2.5/</url>
             <layout>p2</layout>
         </repository>
 
