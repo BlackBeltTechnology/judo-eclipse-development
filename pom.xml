@@ -87,6 +87,7 @@
         <!--suppress UnresolvedMavenProperty -->
         <logback-test-config>${maven.multiModuleProjectDirectory}/logback-test.xml</logback-test-config>
         <logback-version>1.5.12</logback-version>
+        <lombok-version>1.18.34</lombok-version>
 
         <!-- Code Quality-->
         <sonar-maven-plugin-version>3.9.1.2184</sonar-maven-plugin-version>
@@ -101,17 +102,18 @@
     </prerequisites>
  
     <repositories>
+ <!--
         <repository>
             <id>eclipse-epsilon</id>
             <url>http://download.eclipse.org/epsilon/updates/2.5/</url>
             <layout>p2</layout>
         </repository>
-
         <repository>
             <id>eclipse-orbit</id>
-            <url>https://download.eclipse.org/tools/orbit/downloads/drops/R20230531010532/repository</url>
+            <url>https://download.eclipse.org/tools/orbit/simrel/orbit-aggregation/release/4.32.0/</url>
             <layout>p2</layout>
         </repository>
+-->
 
         <repository>
             <id>judo-meta-asm</id>
@@ -203,12 +205,13 @@
             <layout>p2</layout>
         </repository>
 
+        <!--
         <repository>
             <id>judo-esm-ui-preview</id>
             <url>mvn:hu.blackbelt.judo.meta:hu.blackbelt.judo.esm.ui.preview.site:${judo-esm-ui-preview-version}:zip</url>
             <layout>p2</layout>
         </repository>
-
+        -->
         <repository>
             <id>judo-epp-commons</id>
             <url>mvn:hu.blackbelt.judo.eclipse.epp:hu.blackbelt.judo.eclipse.epp.package.common.site:${judo-epp-common-version}:zip</url>
@@ -288,7 +291,7 @@
         <dependency>
             <groupId>ch.qos.logback</groupId>
             <artifactId>logback-classic</artifactId>
-            <version>1.5.12</version>
+            <version>${logback-version}</version>
         </dependency>
     </dependencies>
 
@@ -510,7 +513,7 @@
                         <dependency>
                             <groupId>org.projectlombok</groupId>
                             <artifactId>lombok</artifactId>
-                            <version>1.18.24</version>
+                            <version>${logback-version}</version>
                         </dependency>
                     </dependencies>
                 </plugin>

@@ -4,12 +4,14 @@
       To install these features, point Eclipse at this site.
    </description>
 
+   <!--
    <feature id="hu.blackbelt.judo.esm.ui.preview.feature">
       <category name="designer-development"/>
    </feature>
    <feature id="hu.blackbelt.judo.esm.ui.preview.feature">
       <category name="designer-development"/>
    </feature>
+   -->
    <feature id="hu.blackbelt.judo.jcl.ide.eclipse.feature">
       <category name="designer-development"/>
    </feature>
@@ -163,9 +165,11 @@
    <feature url="features/org.eclipse.epsilon.hutn.dt.feature_2.5.0.qualifier.jar" id="org.eclipse.epsilon.hutn.dt.feature" version="2.5.0.qualifier">
       <category name="Human Usable Textual Notation (HUTN)"/>
    </feature>
+   <!--
    <feature url="features/org.eclipse.epsilon.emc.graphml.feature_2.5.0.qualifier.jar" id="org.eclipse.epsilon.emc.graphml.feature" version="2.5.0.qualifier">
       <category name="Epsilon EMF Integration"/>
    </feature>
+   -->
    <feature url="features/org.eclipse.epsilon.emc.spreadsheets.excel.feature_2.5.0.qualifier.jar" id="org.eclipse.epsilon.emc.spreadsheets.excel.feature" version="2.5.0.qualifier">
       <category name="Epsilon Spreadsheet Integration"/>
    </feature>
