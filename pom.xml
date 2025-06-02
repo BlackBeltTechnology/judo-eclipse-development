@@ -50,7 +50,7 @@
         <project-shortname>judo-eclipse-development</project-shortname>
         <project-repositoryId>BlackBeltTechnology/judo-eclipse-development</project-repositoryId>
 
-        <swagger-p2-version>1.0.4.20230913_065313_f6f1485f_develop</swagger-p2-version>
+        <swagger-p2-version>1.0.4.20250601_171326_0e4aa6b3_develop</swagger-p2-version>
         <judo-epp-common-version>4.33.0.20241127_230009_11b7d34a_develop</judo-epp-common-version>
 
         <epsilon-runtime-eclipse-version>1.5.4.20250221_041403_bc62954e_develop</epsilon-runtime-eclipse-version>
@@ -73,10 +73,10 @@
 
         <judo-meta-measure-version>1.0.2.20250222_040644_be0843f8_develop</judo-meta-measure-version>
         <judo-meta-liquibase-version>1.0.2.20250222_040917_9666758e_develop</judo-meta-liquibase-version>
-        <judo-meta-openapi-version>1.0.1.20250222_040905_b88a36b9_develop</judo-meta-openapi-version>
+        <judo-meta-openapi-version>1.0.1.20250602_042214_db4303fe_develop</judo-meta-openapi-version>
         <judo-meta-query-version>1.0.3.20250222_040643_5af3bedb_develop</judo-meta-query-version>
         <judo-meta-ui-version>1.1.0.20250429_141356_d4d0ed6b_develop</judo-meta-ui-version>
-        <judo-meta-keycloak-version>1.0.1.20250222_040653_801aca72_develop</judo-meta-keycloak-version>
+        <judo-meta-keycloak-version>1.0.1.20250602_042222_8bcc6f26_develop</judo-meta-keycloak-version>
         <judo-tatami-p2-version>1.0.0.20250430_041932_e49b0895_develop</judo-tatami-p2-version>
 
         <judo-script-codegen-version>1.1.0.20250509_121302_095952ea_develop</judo-script-codegen-version>
