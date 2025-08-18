@@ -63,9 +63,6 @@
    <feature id="hu.blackbelt.judo.meta.measure.feature">
       <category name="designer-development"/>
    </feature>
-   <feature id="hu.blackbelt.judo.meta.openapi.feature">
-      <category name="runtime-development"/>
-   </feature>
    <feature id="hu.blackbelt.judo.meta.psm.feature">
       <category name="runtime-development"/>
    </feature>

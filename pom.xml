@@ -75,7 +75,6 @@
 
         <judo-meta-measure-version>1.0.2.20250806_044838_67c9254b_develop</judo-meta-measure-version>
         <judo-meta-liquibase-version>1.0.2.20250806_045056_538d0ee4_develop</judo-meta-liquibase-version>
-        <judo-meta-openapi-version>1.0.1.20250806_045224_349662a9_develop</judo-meta-openapi-version>
         <judo-meta-query-version>1.0.3.20250806_044536_34f491c0_develop</judo-meta-query-version>
         <judo-meta-ui-version>1.1.0.20250806_044203_afba65d4_develop</judo-meta-ui-version>
         <judo-meta-keycloak-version>1.0.1.20250806_044625_0ea79dcf_develop</judo-meta-keycloak-version>
@@ -259,12 +258,6 @@
         <repository>
             <id>judo-meta-rdbms</id>
             <url>mvn:hu.blackbelt.judo.meta:hu.blackbelt.judo.meta.rdbms.site:${judo-meta-rdbms-version}:zip</url>
-            <layout>p2</layout>
-        </repository>
-
-        <repository>
-            <id>judo-meta-openapi</id>
-            <url>mvn:hu.blackbelt.judo.meta:hu.blackbelt.judo.meta.openapi.site:${judo-meta-openapi-version}:zip</url>
             <layout>p2</layout>
         </repository>
 
