@@ -78,7 +78,7 @@
         <judo-meta-query-version>1.0.3.20250820_074854_821654bf_develop</judo-meta-query-version>
         <judo-meta-ui-version>1.1.0.20250820_074859_cf755111_develop</judo-meta-ui-version>
         <judo-meta-keycloak-version>1.0.1.20250820_074909_0a30d4ee_develop</judo-meta-keycloak-version>
-        <judo-tatami-p2-version>1.0.0.20250820_080037_d03fe754_develop</judo-tatami-p2-version>
+        <judo-tatami-p2-version>1.0.0.20250903_041518_b21c1049_develop</judo-tatami-p2-version>
 
         <judo-script-codegen-version>1.1.0.20250820_080907_93b18e1d_develop</judo-script-codegen-version>
         <judo-jql-ide-eclipse-version>1.1.0.20250820_080022_f969647d_develop</judo-jql-ide-eclipse-version>
