@@ -1,3 +1,4 @@
+<?xml version='1.0' encoding='utf-8'?>
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     
@@ -101,9 +102,8 @@
     <prerequisites>
         <maven>3.5.0</maven>
     </prerequisites>
- 
     <repositories>
- <!--
+        <!--
         <repository>
             <id>eclipse-epsilon</id>
             <url>http://download.eclipse.org/epsilon/updates/2.5/</url>
@@ -115,97 +115,81 @@
             <layout>p2</layout>
         </repository>
 -->
-
         <repository>
             <id>judo-meta-asm</id>
             <url>mvn:hu.blackbelt.judo.meta:hu.blackbelt.judo.meta.asm.site:${judo-meta-asm-version}:zip</url>
             <layout>p2</layout>
         </repository>
-
         <repository>
             <id>judo-tatami-p2</id>
             <url>mvn:hu.blackbelt.eclipse:judo-tatami-p2:${judo-tatami-p2-version}:zip:site</url>
             <layout>p2</layout>
         </repository>
-
         <repository>
             <id>epsilon-runtime-eclipse</id>
             <url>mvn:hu.blackbelt.epsilon:hu.blackbelt.epsilon.runtime.site:${epsilon-runtime-eclipse-version}:zip:site</url>
             <layout>p2</layout>
         </repository>
-
         <repository>
             <id>judo-meta-psm</id>
             <url>mvn:hu.blackbelt.judo.meta:hu.blackbelt.judo.meta.psm.site:${judo-meta-psm-version}:zip</url>
             <layout>p2</layout>
         </repository>
-
         <repository>
             <id>judo-meta-esm</id>
             <url>mvn:hu.blackbelt.judo.meta:hu.blackbelt.judo.meta.esm.site:${judo-meta-esm-version}:zip</url>
             <layout>p2</layout>
         </repository>
-
         <repository>
             <id>judo-meta-ui</id>
             <url>mvn:hu.blackbelt.judo.meta:hu.blackbelt.judo.meta.ui.site:${judo-meta-ui-version}:zip</url>
             <layout>p2</layout>
         </repository>
-
         <repository>
             <id>judo-meta-expression</id>
             <url>mvn:hu.blackbelt.judo.meta:hu.blackbelt.judo.meta.expression.site:${judo-meta-expression-version}:zip</url>
             <layout>p2</layout>
         </repository>
-
         <repository>
             <id>judo-meta-expression-esm</id>
             <url>mvn:hu.blackbelt.judo.meta:hu.blackbelt.judo.meta.expression.esm.site:${judo-meta-expression-esm-version}:zip</url>
             <layout>p2</layout>
         </repository>
-
         <repository>
             <id>judo-meta-expression-asm</id>
             <url>mvn:hu.blackbelt.judo.meta:hu.blackbelt.judo.meta.expression.asm.site:${judo-meta-expression-asm-version}:zip</url>
             <layout>p2</layout>
         </repository>
-
         <repository>
             <id>judo-meta-jql</id>
             <url>mvn:hu.blackbelt.judo.meta:hu.blackbelt.judo.meta.jql.site:${judo-meta-jql-version}:zip</url>
             <layout>p2</layout>
         </repository>
-
         <repository>
             <id>judo-meta-jcl</id>
             <url>mvn:hu.blackbelt.judo.meta:hu.blackbelt.judo.meta.jcl.site:${judo-meta-jcl-version}:zip</url>
             <layout>p2</layout>
         </repository>
-
         <repository>
             <id>judo-meta-script</id>
             <url>mvn:hu.blackbelt.judo.meta:hu.blackbelt.judo.meta.script.site:${judo-meta-script-version}:zip</url>
             <layout>p2</layout>
         </repository>
-
         <repository>
             <id>judo-meta-measure</id>
             <url>mvn:hu.blackbelt.judo.meta:hu.blackbelt.judo.meta.measure.site:${judo-meta-measure-version}:zip</url>
             <layout>p2</layout>
         </repository>
-
         <repository>
             <id>judo-jql-ide-eclipse</id>
             <url>mvn:hu.blackbelt.judo:hu.blackbelt.judo.jql.ide.site:${judo-jql-ide-eclipse-version}:zip</url>
             <layout>p2</layout>
         </repository>
-
         <repository>
             <id>judo-jcl-ide-eclipse</id>
             <url>mvn:hu.blackbelt.judo:hu.blackbelt.judo.jcl.ide.site:${judo-jcl-ide-eclipse-version}:zip</url>
             <layout>p2</layout>
         </repository>
-
         <!--
         <repository>
             <id>judo-esm-ui-preview</id>
@@ -218,63 +202,62 @@
             <url>mvn:hu.blackbelt.judo.eclipse.epp:hu.blackbelt.judo.eclipse.epp.package.common.site:${judo-epp-common-version}:zip</url>
             <layout>p2</layout>
         </repository>
-
         <repository>
             <id>emf-genmodel-generator</id>
             <url>mvn:hu.blackbelt.eclipse:hu.blackbelt.eclipse.emf.genmodel.generator.site:${emf-genmodel-generator-version}:zip</url>
             <layout>p2</layout>
         </repository>
-
         <repository>
             <id>judo-genmodel-generator</id>
             <url>mvn:hu.blackbelt.judo:hu.blackbelt.judo.eclipse.emf.genmodel.generator.site:${judo-genmodel-generator-version}:zip</url>
             <layout>p2</layout>
         </repository>
-
         <repository>
             <id>swagger-p2</id>
             <url>mvn:hu.blackbelt.eclipse:swagger-p2:${swagger-p2-version}:zip:site</url>
             <layout>p2</layout>
         </repository>
-
         <repository>
             <id>judo-misc-p2</id>
             <url>mvn:hu.blackbelt.eclipse:judo-misc-p2:${judo-misc-p2-version}:zip:site</url>
             <layout>p2</layout>
         </repository>
-
         <repository>
             <id>judo-script-codegen</id>
             <url>mvn:hu.blackbelt.judo.script:hu.blackbelt.judo.script.codegen.site:${judo-script-codegen-version}:zip</url>
             <layout>p2</layout>
         </repository>
-
         <repository>
             <id>judo-meta-query</id>
             <url>mvn:hu.blackbelt.judo.meta:hu.blackbelt.judo.meta.query.site:${judo-meta-query-version}:zip</url>
             <layout>p2</layout>
         </repository>
-
         <repository>
             <id>judo-meta-rdbms</id>
             <url>mvn:hu.blackbelt.judo.meta:hu.blackbelt.judo.meta.rdbms.site:${judo-meta-rdbms-version}:zip</url>
             <layout>p2</layout>
         </repository>
-
         <repository>
             <id>judo-meta-keycloak</id>
             <url>mvn:hu.blackbelt.judo.meta:hu.blackbelt.judo.meta.keycloak.site:${judo-meta-keycloak-version}:zip</url>
             <layout>p2</layout>
         </repository>
-
         <repository>
             <id>judo-meta-liquibase</id>
             <url>mvn:hu.blackbelt.judo.meta:hu.blackbelt.judo.meta.liquibase.site:${judo-meta-liquibase-version}:zip</url>
             <layout>p2</layout>
         </repository>
-
+        <repository>
+            <id>judong</id>
+            <url>https://repository.judo.technology/repository/maven-judong/</url>
+            <releases>
+                <enabled>true</enabled>
+            </releases>
+            <snapshots>
+                <enabled>false</enabled>
+            </snapshots>
+        </repository>
     </repositories>
-
     <licenses>
         <license>
             <name>Eclipse Public License 2.0</name>
@@ -368,8 +351,7 @@
                     <flattenMode>resolveCiFriendliesOnly</flattenMode>
                     <pomElements>
                         <dependencies>flatten</dependencies>
-                        <repositories>flatten</repositories>
-                    </pomElements>
+                        <repositories>flatten</repositories></pomElements>
                 </configuration>
                 <executions>
                     <execution>
@@ -599,7 +581,7 @@
                                         </goals>
                                     </pluginExecutionFilter>
                                     <action>
-                                        <ignore />
+                                        <ignore/>
                                     </action>
                                 </pluginExecution>
                                 <pluginExecution>
@@ -618,7 +600,7 @@
                                 		</goals>
                                 	</pluginExecutionFilter>
                                 	<action>
-                                		<ignore />
+                                		<ignore/>
                                 	</action>
                                 </pluginExecution>
                                 <pluginExecution>
@@ -637,7 +619,7 @@
                                 		</goals>
                                 	</pluginExecutionFilter>
                                 	<action>
-                                		<ignore />
+                                		<ignore/>
                                 	</action>
                                 </pluginExecution>
                             </pluginExecutions>
@@ -700,14 +682,14 @@
             <id>release-judong</id>
             <distributionManagement>
                 <snapshotRepository>
-                    <id>judong-nexus-distribution</id>
+                    <id>judong-distribution</id>
                     <!--suppress UnresolvedMavenProperty -->
-                    <url>https://nexus.judo.technology/repository/maven-judong-snapshots/</url>
+                    <url>https://repository.judo.technology/repository/maven-judong-upstream/</url>
                 </snapshotRepository>
                 <repository>
-                    <id>judong-nexus-distribution</id>
+                    <id>judong-distribution</id>
                     <!--suppress UnresolvedMavenProperty -->
-                    <url>https://nexus.judo.technology/repository/maven-judong-snapshots/</url>
+                    <url>https://repository.judo.technology/repository/maven-judong-upstream/</url>
                 </repository>
             </distributionManagement>
         </profile>
@@ -756,10 +738,10 @@
                                     <goal>upload</goal>
                                 </goals>
                                 <configuration>
-                                    <serverId>judong-nexus-distribution</serverId>
+                                    <serverId>judong-distribution</serverId>
                                     <fromDir>${basedir}/site/target/repository</fromDir>
                                     <includes>*/**</includes>
-                                    <url>dav:https://nexus.judo.technology/repository/p2-judong/</url>
+                                    <url>dav:https://repository.judo.technology/repository/p2-judong/</url>
                                     <!-- <toDir>${project-shortname}/${project.version}</toDir> -->
                                     <toDir>${project-shortname}/${project.version}</toDir>
                                 </configuration>
@@ -773,10 +755,10 @@
                                     <goal>upload</goal>
                                 </goals>
                                 <configuration>
-                                    <serverId>judong-nexus-distribution</serverId>
+                                    <serverId>judong-distribution</serverId>
                                     <fromDir>${basedir}/site/target/repository</fromDir>
                                     <includes>*/**</includes>
-                                    <url>dav:https://nexus.judo.technology/repository/p2-judong/</url>
+                                    <url>dav:https://repository.judo.technology/repository/p2-judong/</url>
                                     <!-- <toDir>${project-shortname}/${project.version}</toDir> -->
                                     <toDir>${project-shortname}/develop</toDir>
                                 </configuration>
@@ -861,7 +843,7 @@
                                         <toc>left</toc>
                                         <icons>font</icons>
                                         <sectanchors>true</sectanchors>
-                                        <idprefix />
+                                        <idprefix/>
                                         <idseparator>-</idseparator>
                                     </attributes>
                                 </configuration>
