@@ -1,0 +1,57 @@
+# JUDO Eclipse Development
+
+> Aggregated Eclipse P2 update site that packages all JUDO metamodel plugins and development tools into a single installable source for Eclipse IDE.
+
+Key facts:
+- Java 21 (Zulu distribution), Maven 3.9.x with Eclipse Tycho 4.0.13
+- No Java source code — purely an aggregation and packaging project
+- Aggregates 30+ upstream JUDO component P2 repositories into one Eclipse update site
+- Four feature categories: Designer Development, Runtime Development, Development Tools, Epsilon Runtime
+- Multi-platform: Linux (x86_64, aarch64), Windows (x86_64), macOS (x86_64, aarch64)
+- License: Eclipse Public License 2.0 (EPL-2.0)
+
+## Docs
+
+- [README.md](README.md): Project overview, architecture diagrams, and build commands
+- [AGENTS.md](AGENTS.md): Detailed developer guide with build profiles, directory structure, and conventions
+- [CONTRIBUTING.md](CONTRIBUTING.md): Contributor setup and submission guidelines
+- [.github/CIFLOW.md](.github/CIFLOW.md): CI/CD pipeline flow documentation
+
+## Modules
+
+- [site/pom.xml](site/pom.xml): Eclipse P2 repository module — assembles the aggregated update site using tycho-p2-repository-plugin
+- [site/category.xml](site/category.xml): Feature category definitions for the update site (Designer, Runtime, Tools, Epsilon)
+
+## Upstream Components — Designer Development
+
+- [pom.xml](pom.xml): Parent POM defining all upstream P2 repository references and versions
+- ESM Metamodel (`judo-meta-esm`): Editor Specific Model metamodel and designer support
+- UI Metamodel (`judo-meta-ui`): UI metamodel for JUDO Designer
+- JQL IDE (`judo-jql-ide-eclipse`): JUDO Query Language IDE integration for Eclipse
+- JCL IDE (`judo-jcl-ide-eclipse`): JUDO Command Language IDE integration for Eclipse
+- Expression Metamodel (`judo-meta-expression`, `judo-meta-expression-esm`): Expression metamodel with ESM adapter
+- Measure Metamodel (`judo-meta-measure`): Units of measure metamodel
+- JQL/JCL Metamodels (`judo-meta-jql`, `judo-meta-jcl`): Query and command language metamodels
+- Tatami ESM-to-UI (`judo-tatami-p2`): ESM to UI model transformation
+
+## Upstream Components — Runtime Development
+
+- ASM Metamodel (`judo-meta-asm`): Architecture Specific Model metamodel
+- PSM Metamodel (`judo-meta-psm`): Platform Specific Model metamodel (PSM)
+- RDBMS Metamodel (`judo-meta-rdbms`): Relational database metamodel
+- Liquibase Metamodel (`judo-meta-liquibase`): Database migration metamodel
+- Query Metamodel (`judo-meta-query`): Query metamodel
+- Keycloak Metamodel (`judo-meta-keycloak`): Keycloak integration metamodel
+- Script Metamodel (`judo-meta-script`, `judo-script-codegen`): Script metamodel with ESM adapter and JCL builder
+- Expression ASM adapter (`judo-meta-expression-asm`): Expression metamodel ASM adapter and builder
+
+## Upstream Components — Development Tools & Epsilon
+
+- EMF Genmodel Generator (`emf-genmodel-generator`): Generic EMF genmodel generator tool
+- JUDO Genmodel Generator (`judo-genmodel-generator`): JUDO-specific genmodel generator tool
+- Epsilon Runtime (`epsilon-runtime-eclipse`): Wrapped Epsilon runtime for JUDO model pipeline
+
+## Optional
+
+- [LICENSE.txt](LICENSE.txt): Eclipse Public License 2.0 license text
+- [.github/workflows/](https://github.com/BlackBeltTechnology/judo-eclipse-development/tree/develop/.github/workflows): CI/CD pipeline workflows
