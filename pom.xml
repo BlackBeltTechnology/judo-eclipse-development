@@ -79,6 +79,7 @@
         <judo-meta-ui-version>1.1.0.20261107_063115_c2318fb5_develop</judo-meta-ui-version>
         <judo-meta-keycloak-version>1.0.1.20261107_063402_0746b529_develop</judo-meta-keycloak-version>
         <judo-tatami-p2-version>1.0.0.20261107_065433_611df802_develop</judo-tatami-p2-version>
+        <judo-zeta-version>1.0.0.20261106_234507_b887f52c_develop</judo-zeta-version>
 
         <judo-script-codegen-version>1.1.0.20261107_065233_c05a55c7_develop</judo-script-codegen-version>
         <judo-jql-ide-eclipse-version>1.1.0.20260311_102052_90936558_develop</judo-jql-ide-eclipse-version>
@@ -125,6 +126,13 @@
         <repository>
             <id>judo-tatami-p2</id>
             <url>mvn:hu.blackbelt.eclipse:judo-tatami-p2:${judo-tatami-p2-version}:zip:site</url>
+            <layout>p2</layout>
+        </repository>
+
+        <!-- judo-tatami-esm2ui / judo-meta-* bundles import hu.blackbelt.judo.zeta.* (Zeta transformation + validation) -->
+        <repository>
+            <id>judo-zeta-p2</id>
+            <url>mvn:hu.blackbelt.judo.zeta:hu.blackbelt.judo.zeta.p2:${judo-zeta-version}:zip:site</url>
             <layout>p2</layout>
         </repository>
 
