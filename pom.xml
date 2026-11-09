@@ -82,8 +82,8 @@
         <judo-zeta-version>1.0.0.20261106_234507_b887f52c_develop</judo-zeta-version>
 
         <judo-script-codegen-version>1.1.0.20261107_065233_c05a55c7_develop</judo-script-codegen-version>
-        <judo-jql-ide-eclipse-version>1.1.0.20260311_102052_90936558_develop</judo-jql-ide-eclipse-version>
-        <judo-jcl-ide-eclipse-version>1.1.0.20261107_090041_fce0d744_develop</judo-jcl-ide-eclipse-version>
+        <judo-jql-ide-eclipse-version>1.1.0.20261109_075406_fe5b6e1d_develop</judo-jql-ide-eclipse-version>
+        <judo-jcl-ide-eclipse-version>1.1.0.20261109_092349_84deacf7_develop</judo-jcl-ide-eclipse-version>
         <judo-misc-p2-version>1.0.1.20260311_110602_c0ee8bcd_develop</judo-misc-p2-version>
 
         <!--suppress UnresolvedMavenProperty -->
