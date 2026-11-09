@@ -60,7 +60,6 @@
         <judo-genmodel-generator-version>1.1.2.20260312_044532_2c69d4ce_develop</judo-genmodel-generator-version>
 
         <judo-platform-eclipse-version>1.0.0.20220309_142547_a96c82b3_develop</judo-platform-eclipse-version>
-        <judo-esm-ui-preview-version>1.0.0.20241021_040940_38a3e4b7_develop</judo-esm-ui-preview-version>
 
         <judo-meta-rdbms-version>1.0.2.20261107_063125_ce2acfe8_develop</judo-meta-rdbms-version>
         <judo-meta-esm-version>1.2.0.20261107_063136_8b4bf7f3_develop</judo-meta-esm-version>
@@ -214,13 +213,6 @@
             <layout>p2</layout>
         </repository>
 
-        <!--
-        <repository>
-            <id>judo-esm-ui-preview</id>
-            <url>mvn:hu.blackbelt.judo.meta:hu.blackbelt.judo.esm.ui.preview.site:${judo-esm-ui-preview-version}:zip</url>
-            <layout>p2</layout>
-        </repository>
-        -->
         <repository>
             <id>judo-epp-commons</id>
             <url>mvn:hu.blackbelt.judo.eclipse.epp:hu.blackbelt.judo.eclipse.epp.package.common.site:${judo-epp-common-version}:zip</url>
