@@ -4,14 +4,6 @@
       To install these features, point Eclipse at this site.
    </description>
 
-   <!--
-   <feature id="hu.blackbelt.judo.esm.ui.preview.feature">
-      <category name="designer-development"/>
-   </feature>
-   <feature id="hu.blackbelt.judo.esm.ui.preview.feature">
-      <category name="designer-development"/>
-   </feature>
-   -->
    <feature id="hu.blackbelt.judo.jcl.ide.eclipse.feature">
       <category name="designer-development"/>
    </feature>
