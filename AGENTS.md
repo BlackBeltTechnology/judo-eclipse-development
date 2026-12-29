@@ -100,9 +100,9 @@ judo-eclipse-development/
 ### Build & Quality
 - **Maven 3.9.x** — Build automation (via `./mvnw` wrapper)
 - **flatten-maven-plugin 1.3.0** — Resolves CI-friendly `${revision}` property in POMs
-- **JaCoCo 0.8.12** — Code coverage (configured but no source code in this repo)
+- **JaCoCo 0.8.16** — Code coverage (configured but no source code in this repo)
 - **SonarQube** — Code quality analysis (via `sonar-maven-plugin 3.9.1`)
-- **Lombok 1.18.34** — Boilerplate reduction (configured in plugin management)
+- **Lombok 1.18.48** — Boilerplate reduction (configured in plugin management)
 
 ### Packaging & Deployment
 - **sign-maven-plugin 1.1.0** — GPG artifact signing
